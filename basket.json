@@ -1,0 +1,12 @@
+[
+  {
+    "product": "Banana",
+    "price": 67,
+    "quantity": 3
+  },
+  {
+    "product": "Apple",
+    "price": 52,
+    "quantity": 2
+  }
+]
